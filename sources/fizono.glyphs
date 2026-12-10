@@ -1,12 +1,6 @@
 {
 .appVersion = "4108";
 .formatVersion = 4;
-DisplayStrings = (
-"/Lcommaaccent.loclMAH/Ncommaaccent.loclMAH/lcommaaccent.loclMAH/ncommaaccent.loclMAH ̦/commaaccentcomb.loclMAH",
-"/Cacute.loclPLK/Nacute.loclPLK/Oacute.loclPLK/Sacute.loclPLK/Zacute.loclPLK/cacute.loclPLK/nacute.loclPLK/oacute.loclPLK/sacute.loclPLK/zacute.loclPLK/acutecomb.loclPLK/acutecomb.case.loclPLK ́/acutecomb.case/acutecomb.viet/acutecomb.case.viet",
-"́/acutecomb.case/acutecomb.viet/acutecomb.case.viet",
-"ǲ",
-);
 axes = (
 {
 name = Weight;
@@ -7181,7 +7175,7 @@ unicode = 393;
 {
 color = 1;
 glyphname = Dz;
-lastChange = "2026-12-09 23:48:13 +0000";
+lastChange = "2026-12-10 23:44:33 +0000";
 layers = (
 {
 layerId = "673ABB96-B52D-4371-A499-E50FE395CA39";
@@ -7231,9 +7225,9 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(515,38,l),
+(517,38,l),
 (809,542,l),
-(744,542,l),
+(742,542,l),
 (450,38,l),
 );
 },
@@ -37180,7 +37174,7 @@ unicode = 598;
 {
 color = 1;
 glyphname = dz;
-lastChange = "2026-12-09 23:55:44 +0000";
+lastChange = "2026-12-10 23:44:36 +0000";
 layers = (
 {
 layerId = "673ABB96-B52D-4371-A499-E50FE395CA39";
@@ -37198,9 +37192,9 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(515,38,l),
+(517,38,l),
 (809,542,l),
-(744,542,l),
+(742,542,l),
 (450,38,l),
 );
 },

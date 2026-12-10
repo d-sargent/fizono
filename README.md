@@ -2,7 +2,7 @@
 
 _Fizono_ is a contemporary, low-contrast monospace sans serif designed for display use. Its wide overall proportions distinguish it from typical monospaced designs, minimising the 'crushed' appearance often seen in wider characters like the M and W.
 
-Featuring seven weights from Light to Black, _Fizono_ supports the full Google Fonts Latin Core, Plus, African, Pan Africa, Beyond, and Vietnamese Character Sets. It supports all [Indigenous Australian languages](https://github.com/enabling-languages/australian_indigenous/wiki) and includes several Stylistic Sets with alternate character designs.
+Featuring seven weights from Light to Black, _Fizono_ sincludes the full Google Fonts Latin Core, Plus, Vietnamese, African, Pan African, and Beyond Character Sets. It supports 893 languages including all [Indigenous Australian languages](https://github.com/enabling-languages/australian_indigenous/wiki) and includes several Stylistic Sets with alternate character designs.
 
 
 ![Sample Image](documentation/FizonoGitHubImages.png)
@@ -24,6 +24,10 @@ As a design practitioner, David is interested in how creative practice can engag
       
 
 ## Changelog
+
+**December 2026. Version 0.5**
+* Added additional localisation features
+* Verified support for 893 languages through the [Google Fonts Shaperglot tool](https://googlefonts.github.io/shaperglot/)
 
 **November 2026. Version 0.4**
 * [Google Fonts African](https://github.com/googlefonts/glyphsets) Character Set completed

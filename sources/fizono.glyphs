@@ -1,9 +1,6 @@
 {
 .appVersion = "4108";
 .formatVersion = 3;
-DisplayStrings = (
-"ʃ"
-);
 axes = (
 {
 name = Weight;
